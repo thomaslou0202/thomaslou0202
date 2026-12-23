@@ -31,3 +31,5 @@
 有bug 想提供想法或單純想煩我 歡迎到各專案開 issue
 
 那就下一個坑見 88
+
+哦然後頭貼不是小克 是[足立](https://x.com/0_ONIBI/status/2094760291624219049?a=DudCBmB2e9aBluyJgec&s=20)
