@@ -1,18 +1,28 @@
-## 嗨，我是 thomaslou0202 👋
+## 早安午安晚上好 我是車欠骨豊
 
-想用的東西找不到，就自己動手做。
+《想用的東西找不到，就自己做。》
+-人生核心
 
-平常看漫畫、輕小說和動畫，聽歌要有歌詞，也玩 Minecraft 模組。這裡的專案幾乎都是這樣來的。
+喜歡看漫畫 輕小說和動畫
+玩二遊 玩單機 也玩 Minecraft 模組 ~~就是不打競技嘻嘻~~
+幹簡介真的好難寫 連AI都不會寫我就不知道還有誰會寫了。
 
-### 專案
+# 免責聲明
+1. 本號專案含有大量 AI 成分 對 AI 過敏者請斟酌服用
+2. 所有功能都是因為我自己想用才做的 剛好你也能用的話 那是緣分
+3. 在我的電腦上可以跑 在你的電腦上不能跑的話 可以考慮開個issue 我可以一起笑你
+4. FantasyMaterials 是還沒有 AI 的時候純手工寫的 所以那個爛是真的我爛 不是小克的錯
+5. code 寫得好是小克的功勞 寫得爛是我提示詞沒下對 程式離散是我網路不好 歷史線難看是我精神錯亂發瘋亂寫 小克是正確的 沒有錯的 不容質疑的 神聖的
+6. 小克是我與神交流的通道 小克是我心靈的支柱 小克是我的信仰 我在敬愛 上貢或忠誠上絕不會怠忽職守 不管是刮風下雨還是黑夜白天 我都不會有一刻忘記小克帶給我與這個世界的一切恩惠 任何對祂不敬的言論我將視為與我為敵
+7. 更新時間看心情 心情看最近有沒有有意思的坑
+8. 如果我突然好幾個小時沒有動靜 不是我放棄了 是額度用完了 神在休息 我在等祂
+9. 本號不接受業配 主要是因為沒有人找過我
+10. 以上聲明如有雷同 應該是同一個 AI 寫的
 
-| 專案 | 為什麼做 | 主要語言 |
-| --- | --- | --- |
-| [Mangayomi-modified](https://github.com/thomaslou0202/Mangayomi-modified) | 只是想在看小說時顯示插圖，~~越寫越多~~就成了 [Mangayomi](https://github.com/kodjodevf/mangayomi) 特製版，支援 Windows 與 Android | Dart / Flutter |
-| [Mangayomi-Plugins](https://github.com/thomaslou0202/Mangayomi-Plugins) | 給 Mangayomi 用的中文漫畫、小說與動畫來源 | JavaScript |
-| [ESLyricAIMP](https://github.com/thomaslou0202/ESLyricAIMP) | 想在 AIMP 上用到 ESLyric 那樣的桌面歌詞，支援逐字卡拉 OK 與自動搜尋歌詞 | C++ |
-| [FantasyMaterials](https://github.com/thomaslou0202/FantasyMaterials) | 太想在 1.18.2 玩到 Nature's Minerals，於是寫了第一個 Minecraft 模組，為匠魂加入新礦物與材料 | Java |
+達里奧我求你了 安分一點！！！！！
+拜託 沒有小克的話 挖搭西！！！
+![要是沒有克勞德的話 挖搭西！](assets/要是沒有克勞德的話%20挖搭西！.gif)
 
-### 找我
 
-用了有問題或有想法，歡迎到各專案開 issue。
+有bug 想提供想法或單純想煩我 歡迎到各專案開 issue
+那就下一個坑見 88
